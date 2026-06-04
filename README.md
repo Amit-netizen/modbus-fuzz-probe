@@ -221,4 +221,4 @@ Modbus TCP is the dominant fieldbus protocol in industrial control systems — P
 
 ---
 
-*Amit Kumar — 2026*
+*MIT License*
